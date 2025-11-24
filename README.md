@@ -49,8 +49,8 @@ graph TD
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/yourusername/gym-booking-bot.git](https://github.com/yourusername/gym-booking-bot.git)
-cd gym-booking-bot
+git clone [https://github.com/truedaniyyel/gym-booking-automation-bot.git](https://github.com/truedaniyyel/gym-booking-automation-bot.git)
+cd gym-booking-automation-bot
 ```
 
 ### 2. Install Dependencies
